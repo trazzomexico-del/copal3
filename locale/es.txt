@@ -3,12 +3,6 @@
 ## Acción
 
 ### URL
-PopupWebFrameBehaviour_CB80B196_97A1_AD0C_41D7_561E1D33FF34.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=1043081574&single=true
-PopupWebFrameBehaviour_CB353F9B_97A3_5504_41DA_C9FE5927DCE6.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=1308012539&single=true
-PopupWebFrameBehaviour_9DD4FDB9_A60F_32CA_41B1_7B287AFB35F7.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=161334507&single=true
-PopupWebFrameBehaviour_9E35E281_A611_76BB_41BF_23DA77A45517.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=332347065&single=true
-PopupWebFrameBehaviour_E356B25E_A631_1649_41E4_3127DC8F38CD.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=470245192&single=true
-PopupWebFrameBehaviour_453F104A_5695_8804_41D2_5833B99AF189.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=49325374&single=true
 PopupWebFrameBehaviour_C9101A9F_97AF_7F3B_4198_0E9C1DBCF9CC.url = https://docs.google.com/spreadsheets/d/e/2PACX-1vQUTGj2-R3xsk5-BVG6IRKODoTGvy9--FSclEU9QCisnFY9cFKH5Pig_7M5ex9hLfoEnFApXGnbBh8r/pubhtml?gid=541816367&single=true
 WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1291.5761016692907!2d-100.40657554645128!3d20.510452587013862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2smx!4v1780624378086!5m2!1ses!2smx
 WebFrame_4AA4226B_5EE9_BBD2_41D7_93443020E72E.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182
@@ -34,9 +28,9 @@ HotspotPanoramaOverlayTextImage_B3AF4AF4_93EE_06E8_41D1_9D8AEB325B64.text = Esta
 ### Floorplan
 
 ### Imágen
-imlevel_AC99FB9F_BEA7_279D_41E3_2FE465108775.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_0.webp
-imlevel_AC99EBA0_BEA7_27A3_41E5_0E244C243A52.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_1.webp
-imlevel_AC999BA0_BEA7_27A3_41D9_E7F0E8DACC28.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_2.webp
+imlevel_AD1BA4E8_BEA3_61A3_41BD_2AEC89F2C416.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_0.webp
+imlevel_AD1BB4E9_BEA3_61A5_41CA_8B2105E8458C.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_1.webp
+imlevel_AD1B84E9_BEA3_61A5_41D8_377C2CD2367A.url = media/map_3D88E67F_2E72_B798_41B1_004801CAB30A_es_2.webp
 imlevel_F2F8F836_9863_BB0D_41E0_F6FA79093116.url = media/panorama_0D987A72_1EB1_E27A_41A0_3EE885BF6467_HS_21809fpc_es.webp
 imlevel_B94003CD_93AA_0739_41C7_7974E735B368.url = media/panorama_0D987A72_1EB1_E27A_41A0_3EE885BF6467_HS_4skausls_es.webp
 imlevel_B94EA3B5_93AA_0769_41D1_30B85E31B19A.url = media/panorama_0D987A72_1EB1_E27A_41A0_3EE885BF6467_HS_5dnl5gok_es.webp
